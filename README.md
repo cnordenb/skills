@@ -1,6 +1,6 @@
 # [sitrep](sitrep/SKILL.md)
 
-For when you have n sessions open and want to get quick situational awareness update on any session with minimal time wasted.
+For when you've forgotten all context and want to get quick situational awareness update on any session with minimal time wasted.
 
 # [shift-left](sitrep/SKILL.md)
 
